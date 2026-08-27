@@ -331,7 +331,7 @@ screens/api.js
 ### 1. Clone the project
 
 ``` bash
-git clone <your-repository-url>
+git clone https://github.com/SeeniselvamB/Salary_Calculator_App.git
 cd SalaryCalculator
 ```
 
